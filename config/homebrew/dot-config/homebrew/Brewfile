@@ -1,0 +1,12 @@
+brew "htop"
+brew "ripgrep"
+brew "fd"
+brew "wget"
+# For now, neovim-flake should be checked out, built locally, and added to the nix profile with `nix profile install .#`
+# inputs.neovim-flake.packages.${system}.default
+brew "tree"
+brew "vim"
+brew "lazygit"
+brew "fnm"
+brew "direnv"
+brew "postgresql@18"
