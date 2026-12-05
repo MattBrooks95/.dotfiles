@@ -1,1 +1,2 @@
 PROMPT="%F{yellow}%n%F{red}@%F{yellow}%m%F{red}:%F{#00FFFF}%~%F{red}$%F{green} "
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
