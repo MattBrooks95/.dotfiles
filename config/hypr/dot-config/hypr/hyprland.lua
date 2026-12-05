@@ -14,7 +14,7 @@ end
 local host = get_host()
 if host == "lemur" then
 		require("modules.lemur_laptop")
-elseif host == "antec" then
+elseif host == "section9" then
 		require("modules.antec_desktop")
 else
 		print("hyrland.lua failed to determine configuration for machine host")
