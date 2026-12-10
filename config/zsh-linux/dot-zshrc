@@ -1,2 +1,17 @@
+eval "$(direnv hook zsh)"
 PROMPT="%F{yellow}%n%F{red}@%F{yellow}%m%F{red}:%F{#00FFFF}%~%F{red}$%F{green} "
 export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+
+# TODO share common settings between macos setup & linux
+# TODO is there a way to not hardcode the home path? A way to replace /Users/<user> or /home/<user> with a HOME variable or something like that
+alias docker="podman"
+alias npx="npm exec --no-install --"
+alias lsa="ls -la"
+alias ll="ls -l"
+
+export PATH="/home/motoko/.cargo/bin:$PATH"
+export PATH="/home/motoko/.local/bin:$PATH"
+eval "$(fnm env --use-on-cd --shell zsh)"
+autoload bashcompinit && bashcompinit
+autoload -Uz compinit && compinit # TODO duplicated with line 12?
+export PATH="$PATH:/home/motoko/.npm/bin"
