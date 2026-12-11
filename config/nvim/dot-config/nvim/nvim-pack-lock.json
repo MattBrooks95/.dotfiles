@@ -1,0 +1,84 @@
+{
+  "plugins": {
+    "LuaSnip": {
+      "rev": "5a1e39223db9a0498024a77b8441169d260c8c25",
+      "src": "https://github.com/L3MON4D3/LuaSnip",
+      "version": "'v2.4.1'"
+    },
+    "catpuccin": {
+      "rev": "c9e205fe035d622b3c2d66ee42edf368c0c31fd5",
+      "src": "https://github.com/catppuccin/nvim",
+      "version": "'v1.9.0'"
+    },
+    "cmp-nvim-lsp": {
+      "rev": "a8912b88ce488f411177fc8aed358b04dc246d7b",
+      "src": "https://github.com/hrsh7th/cmp-nvim-lsp",
+      "version": "'a8912b88ce488f411177fc8aed358b04dc246d7b'"
+    },
+    "cmp_luasnip": {
+      "rev": "98d9cb5c2c38532bd9bdb481067b20fea8f32e90",
+      "src": "https://github.com/saadparwaiz1/cmp_luasnip",
+      "version": "'98d9cb5c2c38532bd9bdb481067b20fea8f32e90'"
+    },
+    "dracula.nvim": {
+      "rev": "94fa7885a06a67f0a8bfa03e064619d05d1ba496",
+      "src": "https://github.com/mofiqul/dracula.nvim",
+      "version": "'94fa7885a06a67f0a8bfa03e064619d05d1ba496'"
+    },
+    "lspkind.nvim": {
+      "rev": "d79a1c3299ad0ef94e255d045bed9fa26025dab6",
+      "src": "https://github.com/onsails/lspkind.nvim",
+      "version": "'d79a1c3299ad0ef94e255d045bed9fa26025dab6'"
+    },
+    "lualine.nvim": {
+      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
+      "src": "https://github.com/nvim-lualine/lualine.nvim",
+      "version": "'master'"
+    },
+    "monokai.nvim": {
+      "rev": "b8bd44d5796503173627d7a1fc51f77ec3a08a63",
+      "src": "https://github.com/tanvirtin/monokai.nvim",
+      "version": "'b8bd44d5796503173627d7a1fc51f77ec3a08a63'"
+    },
+    "neoformat": {
+      "rev": "9d95e5ca3ab263363758d5b1d7a174a30556ab2d",
+      "src": "https://github.com/sbdchd/neoformat",
+      "version": "'master'"
+    },
+    "nvim-cmp": {
+      "rev": "8c82d0bd31299dbff7f8e780f5e06d2283de9678",
+      "src": "https://github.com/hrsh7th/nvim-cmp",
+      "version": "'v0.0.2'"
+    },
+    "nvim-lspconfig": {
+      "rev": "5bfcc89fd155b4ffc02d18ab3b7d19c2d4e246a7",
+      "src": "https://github.com/neovim/nvim-lspconfig",
+      "version": "'v2.5.0'"
+    },
+    "plenary.nvim": {
+      "rev": "50012918b2fc8357b87cff2a7f7f0446e47da174",
+      "src": "https://github.com/nvim-lua/plenary.nvim",
+      "version": "'50012918b2fc8357b87cff2a7f7f0446e47da174'"
+    },
+    "telescope.nvim": {
+      "rev": "e69b434b968a33815e2f02a5c7bd7b8dd4c7d4b2",
+      "src": "https://github.com/nvim-telescope/telescope.nvim",
+      "version": "'v0.2.0'"
+    },
+    "tokyonight.nvim": {
+      "rev": "2cd12582c98a3552032824ffa67fd44b4d81184a",
+      "src": "https://github.com/folke/tokyonight.nvim",
+      "version": "'v4.8.0'"
+    },
+    "vim-fugitive": {
+      "rev": "96c1009fcf8ce60161cc938d149dd5a66d570756",
+      "src": "https://github.com/tpope/vim-fugitive",
+      "version": "'96c1009fcf8ce60161cc938d149dd5a66d570756'"
+    },
+    "vim-surround": {
+      "rev": "3d188ed2113431cf8dac77be61b842acb64433d9",
+      "src": "https://github.com/tpope/vim-surround",
+      "version": "'3d188ed2113431cf8dac77be61b842acb64433d9'"
+    }
+  }
+}

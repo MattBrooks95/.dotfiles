@@ -8,6 +8,8 @@ require("sets")
 --TODO how does this setting relate to LSP gutter messages and git gutter messages
 vim.opt.signcolumn = "yes"
 
+require("setup_packages")
+
 --" GIT 
 --" this appends the vim fugitive status to the status line in the bottom
 --" of the screen
