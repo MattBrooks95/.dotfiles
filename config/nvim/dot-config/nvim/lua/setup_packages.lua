@@ -1,70 +1,74 @@
+local function github_url(username, prj_name)
+		return "https://github.com" .. "/" .. username .. "/" .. prj_name
+end
+
 vim.pack.add({
 		{
-				src  = "https://github.com/tpope/vim-surround",
+				src  = github_url("tpope", "vim-surround"),
 				version = "3d188ed2113431cf8dac77be61b842acb64433d9"
 		},
 		{
-				src  = "https://github.com/L3MON4D3/LuaSnip",
+				src  = github_url("L3MON4D3", "LuaSnip"),
         version = "v2.4.1"
 		},
 		-- necessary for lsp completions and snippets
 		{
-				src  = "https://github.com/hrsh7th/nvim-cmp",
+				src  = github_url("hrsh7th", "nvim-cmp"),
 				version = "v0.0.2",
 		},
 		{
-				src  = "https://github.com/hrsh7th/cmp-nvim-lsp",
+				src  = github_url("hrsh7th", "cmp-nvim-lsp"),
 				version = "a8912b88ce488f411177fc8aed358b04dc246d7b",
 		},
 		{
-				src  = "https://github.com/neovim/nvim-lspconfig";
+				src  = github_url("neovim", "nvim-lspconfig"),
 				version = "v2.5.0",
 		},
 		{
-				src     = "https://github.com/saadparwaiz1/cmp_luasnip",
+				src     = github_url("saadparwaiz1", "cmp_luasnip"),
 				version = "98d9cb5c2c38532bd9bdb481067b20fea8f32e90",
 		},
 		{
-				src = "https://github.com/nvim-telescope/telescope.nvim",
+				src = github_url("nvim-telescope", "telescope.nvim"),
 				version = "v0.2.0",
 		},
 		{
-				src = "https://github.com/nvim-lua/plenary.nvim",
+				src = github_url("nvim-lua", "plenary.nvim"),
 				version = "50012918b2fc8357b87cff2a7f7f0446e47da174"
 		},
 		{
         -- git integration
-				src = "https://github.com/tpope/vim-fugitive",
+				src = github_url("tpope", "vim-fugitive"),
 				version = "96c1009fcf8ce60161cc938d149dd5a66d570756",
 		},
 		{
-				src = "https://github.com/onsails/lspkind.nvim",
+				src = github_url("onsails", "lspkind.nvim"),
 				version = "d79a1c3299ad0ef94e255d045bed9fa26025dab6",
 		},
 		{
-				src = "https://github.com/nvim-lualine/lualine.nvim",
+				src = github_url("nvim-lualine", "lualine.nvim"),
 				version = "master",
 		},
 		-- themes
 		{
-				src = "https://github.com/mofiqul/dracula.nvim",
+				src = github_url("mofiqul", "dracula.nvim"),
 				version = "94fa7885a06a67f0a8bfa03e064619d05d1ba496",
 		},
 		{
-				src = "https://github.com/catppuccin/nvim",
+				src = github_url("catppuccin", "nvim"),
 				name = "catpuccin",
 				version = "v1.9.0",
 		},
 		{
-				src = "https://github.com/folke/tokyonight.nvim",
+				src = github_url("folke", "tokyonight.nvim"),
 				version = "v4.8.0",
 		},
 		{
-				src = "https://github.com/tanvirtin/monokai.nvim",
+				src = github_url("tanvirtin", "monokai.nvim"),
 				version = "b8bd44d5796503173627d7a1fc51f77ec3a08a63",
 		},
 		{
-				src = "https://github.com/sbdchd/neoformat",
+				src = github_url("sbdchd", "neoformat"),
 				version = "master",
 		},
 });

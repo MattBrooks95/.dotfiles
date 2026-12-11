@@ -1,4 +1,5 @@
 -- https://www.mitchellhanberg.com/modern-format-on-save-in-neovim/
+-- TODO should this be 'local function'???
 function setup()
 		vim.api.nvim_create_autocmd({ 'LspAttach' }, {
 				group = vim.api.nvim_create_augroup("lsp", { clear = true })
