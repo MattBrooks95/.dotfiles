@@ -15,3 +15,7 @@ eval "$(fnm env --use-on-cd --shell zsh)"
 autoload bashcompinit && bashcompinit
 autoload -Uz compinit && compinit # TODO duplicated with line 12?
 export PATH="$PATH:/home/motoko/.npm/bin"
+
+if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs" ]; then
+	. "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs"
+fi
