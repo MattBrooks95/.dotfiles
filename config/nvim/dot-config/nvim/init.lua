@@ -46,8 +46,6 @@ end, { silent = true })
 require("nvim_cmp_setup")
 --telescope setup
 require("nvim_telescope_setup")
---tree sitter setup
-require("nvim_tree_sitter_setup")
 
 -- lualine status bar
 require("lualine_setup")
