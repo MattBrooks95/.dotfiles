@@ -9,12 +9,13 @@ alias npx="npm exec --no-install --"
 alias lsa="ls -la"
 alias ll="ls -l"
 
-export PATH="/home/motoko/.cargo/bin:$PATH"
-export PATH="/home/motoko/.local/bin:$PATH"
+export PATH="$HOME/.cargo/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$PATH:$HOME/.npm/bin"
+export PATH="$PATH:$HOME/.ghcup/bin"
 eval "$(fnm env --use-on-cd --shell zsh)"
 autoload bashcompinit && bashcompinit
 autoload -Uz compinit && compinit # TODO duplicated with line 12?
-export PATH="$PATH:/home/motoko/.npm/bin"
 
 if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs" ]; then
 	. "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs"
