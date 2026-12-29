@@ -23,4 +23,9 @@ if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs" ]; then
 	. "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs"
 fi
 
-zle_highlight=(region:bg=blue,fg=white default:fg=green,bg=black suffix:fg=red)
+zle_highlight=(
+	region:bg=blue,fg=white
+	default:fg=green,bg=black
+	suffix:fg=red
+	isearch:fg=white,bg=red
+)
