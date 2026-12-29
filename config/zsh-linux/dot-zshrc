@@ -17,6 +17,10 @@ eval "$(fnm env --use-on-cd --shell zsh)"
 autoload bashcompinit && bashcompinit
 autoload -Uz compinit && compinit # TODO duplicated with line 12?
 
+zstyle ':completion:*' list-colors '${(s.:.)LS_COLORS}' "ma=48;5;244;38;5;255"
+
 if [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs" ]; then
 	. "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs"
 fi
+
+zle_highlight=(region:bg=blue,fg=white default:fg=green,bg=black suffix:fg=red)
