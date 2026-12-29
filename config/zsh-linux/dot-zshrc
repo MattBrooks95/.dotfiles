@@ -1,5 +1,5 @@
 eval "$(direnv hook zsh)"
-PROMPT="%F{yellow}%n%F{red}@%F{yellow}%m%F{red}:%F{#00FFFF}%~%F{red}$%F{green} "
+PROMPT="%F{#d1cc38}%n%F{red}@%F{#d1cc38}%m%F{red}:%F{#05fcfc}%~%F{red}$%F{#92F7B7} "
 export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 
 # TODO share common settings between macos setup & linux
@@ -25,7 +25,7 @@ fi
 
 zle_highlight=(
 	region:bg=blue,fg=white
-	default:fg=green,bg=black
+	default:fg=#92f7b7,bg=black
 	suffix:fg=red
 	isearch:fg=white,bg=red
 )
