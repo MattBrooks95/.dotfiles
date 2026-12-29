@@ -1,4 +1,4 @@
-sudo pacman -S --needed tree-sitter
+sudo pacman -S --needed libatomic tree-sitter tree-sitter-cli
 github_target="https://github.com/tree-sitter/tree-sitter-haskell/releases/download/v0.24.1/tree-sitter-haskell.tar.gz"
 
 hash="6de8df35aa0429c10f172b9f81e11d7013c610e34aba38ad66ea383a3599c0bd"
@@ -36,7 +36,13 @@ fi
 
 cp ./queries/* "$haskell_queries_dir"
 
-haskell_so_file="${nvim_runtime_dir}/parser/haskell.so"
+nvim_parser_dir="${nvim_runtime_dir}/parser"
+if [ ! -d $nvim_parser_dir]; then
+	echo "making ${nvim_parser_dir}"
+	mkdir -p "$nvim_parser_dir"
+fi
+
+haskell_so_file="${nvim_parser_dir}/haskell.so"
 if [ ! -f $haskell_so_file ]; then
 	echo "copying parser to $haskell_so_file"
 	cp ./parser.so $haskell_so_file

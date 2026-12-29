@@ -9,6 +9,10 @@ pushd "$BUILD_DIR"
 git clone --branch="$BRANCH" --depth=1 https://github.com/neovim/neovim .
 git checkout "$BRANCH"
 INSTALL_PATH="$HOME/.local/share/nvim"
+if [ ! -d "$HOME/.local/share/nvim" ]; then
+	echo "making ~/.local/share/nvim"
+	mkdir -p "$INSTALL_PATH"
+fi
 echo "Building and installing to $INSTALL_PATH"
 make CMAKE_BUILD_TYPE=Release CMAKE_EXTRA_FLAGS="-DCMAKE_INSTALL_PREFIX=$INSTALL_PATH" install
 NVIM_BIN_PATH="$HOME/.local/share/nvim/bin/nvim" 
