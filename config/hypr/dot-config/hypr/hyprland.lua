@@ -12,7 +12,7 @@ end
 
 -- import configurations that depend on the computer
 local host = get_host()
-if host == "lemur" then
+if host == "lemur-section9" then
 		require("modules.lemur_laptop")
 elseif host == "section9" then
 		require("modules.antec_desktop")
